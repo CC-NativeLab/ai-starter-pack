@@ -4,8 +4,6 @@
 
 # AI Starter Pack · 一句话配齐你的 AI 工作台
 
-![约 0.4 MB 的 Agent Skill · Codex 智能体工作流编排 × Python 本地自动化部署 × SwiftUI 原生工作台。盘点本机 AI、按需安装，配好 macOS 工作台。](/../readme-media/stack.png)
-
 **你挑想用的 AI，Codex 帮你自动下载安装，配好工作台。**
 
 装过的自动跳过，缺的按你选的补齐。以后打开一个工作台，就能选 AI、看会员、查额度，一键打开想用的工具。
@@ -13,6 +11,8 @@
 **不用自己配 API。** 在 Mac 上，工作台能用你已登录的 Codex 推荐工具。你同意后，Codex 还会帮你接好能用的额度查询接口。只能手动核实的，就标上核对日期。
 
 **[↓ 下载 ai-starter-pack.zip · 约 0.4 MB](https://github.com/CC-NativeLab/ai-starter-pack/blob/main/ai-starter-pack.zip?raw=true)**
+
+![约 0.4 MB 的 Agent Skill · Codex 智能体工作流编排 × Python 本地自动化部署 × SwiftUI 原生工作台。盘点本机 AI、按需安装，配好 macOS 工作台。](/../readme-media/stack.png)
 
 ## 把 ZIP 发给 Codex，不用写提示词
 
