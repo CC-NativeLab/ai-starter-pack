@@ -6,7 +6,7 @@
 
 **你挑想用的 AI，Codex 帮你自动下载安装，配好工作台。**
 
-AI 工作台是一款 **Codex 智能体技能（Skill）**，还配了一个桌面工作台。装过的 AI 自动跳过，缺的按你选的补齐。以后选 AI、看会员、查额度，都能在一处完成。
+装过的自动跳过，缺的按你选的补齐。以后打开一个工作台，就能选 AI、看会员、查额度，一键打开想用的工具。
 
 **不用自己配 API。** 在 Mac 上，工作台能用你已登录的 Codex 推荐工具。你同意后，Codex 还会帮你接好能用的额度查询接口。只能手动核实的，就标上核对日期。
 
@@ -14,19 +14,15 @@ AI 工作台是一款 **Codex 智能体技能（Skill）**，还配了一个桌�
 
 ![约 0.4 MB 的 Agent Skill · Codex 智能体工作流编排 × Python 本地自动化部署 × SwiftUI 原生工作台。盘点本机 AI、按需安装，配好 macOS 工作台。](/../readme-media/stack.png)
 
-## 发 ZIP 或链接，装一次就能反复用
+## 把 ZIP 发给 Codex，不用写提示词
 
 ![把 ZIP 发给 Codex，选想装的 AI，配好后从 Mac 程序坞打开工作台。](/../readme-media/start.png)
 
-**把[项目链接](https://github.com/CC-NativeLab/ai-starter-pack)或 ZIP 发给电脑上的 ChatGPT 或 Codex 就行。** 不用另外发口令、点安装按钮，也可以顺手写上你的偏好。
-
-识别到链接后，能操作本机的助手会自动下载本仓库 `main` 里的 `ai-starter-pack.zip`，检查后按包内 `SKILL.md` 装成个人技能。已有 ZIP 就直接用。遇到权限或需要你做选择时，助手会主动问。云端对话无法写入电脑时，请把原消息发给本机 Codex。
+**把 ZIP 或下方链接发给 Codex 桌面端，它会自动安装 Skill。** 也可以加一句「只装 Claude」。
 
 ```text
 https://github.com/CC-NativeLab/ai-starter-pack
 ```
-
-下次开新对话，说「用 `$ai-starter-pack` 更新我的 AI 工作台」，不用再发 ZIP。暂时找不到技能时，重开 Codex 再试。
 
 想知道还缺哪款？选「先看热门清单」，Codex 会把电脑里的 AI 和热门前十名做对比。看完直接选。
 
@@ -138,7 +134,7 @@ https://github.com/CC-NativeLab/ai-starter-pack
 
 </details>
 
-觉得好用，欢迎给 [AI Starter Pack](https://github.com/CC-NativeLab/ai-starter-pack) 点一颗 **Star**。完全自愿，不影响使用。
+觉得好用，欢迎给 [AI Starter Pack](https://github.com/CC-NativeLab/ai-starter-pack) 点一颗 **Star**。也可以直接告诉安装助手「帮我给这个项目点星」。跳过也能正常用。
 
 <sub>[CC-NativeLab](https://github.com/CC-NativeLab)</sub>
 
