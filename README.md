@@ -68,7 +68,7 @@ https://github.com/CC-NativeLab/ai-starter-pack
 
 ![Mac 工作台中的 Gemini 详情页，左边选择应用，右边查看用途，底部一键打开。](/../readme-media/brief.png)
 
-网页和桌面应用都能放在这里。比如点 **ChatGPT** 打开网页，点 **Codex** 启动桌面应用。关掉浏览器标签页，下次也能从工作台找到它。
+网页和桌面应用都能放在这里。比如点 **ChatGPT** 打开网页，点 **Codex** 启动桌面应用。在 Mac 上，如果 ChatGPT 桌面版内置了 Codex，验证通过后也会保留这两个独立入口。关掉浏览器标签页，下次也能从工作台找到它。
 
 ## 查看会员、剩余额度和重置时间
 
