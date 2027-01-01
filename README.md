@@ -10,9 +10,9 @@
 
 **不用自己配 API。** 在 Mac 上，工作台能用你已登录的 Codex 推荐工具。你同意后，Codex 还会帮你接好能用的额度查询接口。只能手动核实的，就标上核对日期。
 
-**[↓ 下载 ai-starter-pack.zip · 约 0.4 MB](https://github.com/CC-NativeLab/ai-starter-pack/blob/main/ai-starter-pack.zip?raw=true)**
+**[↓ 下载 ai-starter-pack.zip · Mac 版 1.5.1 · 约 0.5 MB](https://github.com/CC-NativeLab/ai-starter-pack/blob/main/ai-starter-pack.zip?raw=true)**
 
-![约 0.4 MB 的 Agent Skill · Codex 智能体工作流编排 × Python 本地自动化部署 × SwiftUI 原生工作台。盘点本机 AI、按需安装，配好 macOS 工作台。](/../readme-media/stack.png)
+![约 0.5 MB 的 Agent Skill · Codex 智能体工作流编排 × Python 本地自动化部署 × SwiftUI 原生工作台。盘点本机 AI、按需安装，配好 macOS 工作台。](/../readme-media/stack.png)
 
 ## 把 ZIP 发给 Codex，不用写提示词
 
@@ -42,13 +42,15 @@ https://github.com/CC-NativeLab/ai-starter-pack
 
 ![打开工作台，在右侧「帮我选 AI」直接打字或点语音输入。](/../readme-media/advisor.png)
 
-点 **请 Codex 推荐**，用你自己的 Codex 额度。能用一款解决，就不用来回切换。需要几款配合，就按步骤告诉你怎么搭。
+**必需能力** 可以让 Codex 自动判断，也可以自己勾选，比如「理解视频」和「演示文稿」。点 **请 Codex 推荐**，用你自己的 Codex 额度。能用一款解决，就不用来回切换。需要几款配合，就按步骤告诉你怎么搭。
 
 ![Codex 推荐界面示例，优先推荐已有会员的方案，每款都能看优势、注意事项和打开入口。](/../readme-media/choice.png)
 
 有几种合适的做法时，最多给你三套，**默认选好最推荐的一套**。比如先让 Gemini 找重点，用 ChatGPT 写文案，再让 Claude 排成幻灯片。每一步都写清楚它擅长什么、哪里需要你再核对。点 **打开** 就能去用。
 
-先看能不能做，再看有没有会员。同样合适时，优先用你已经付费的工具。会员只在你的 Mac 上参与排序，查不到就不猜。
+默认用 **综合推荐**，先看能不能做，再优先用你已经付费的工具。想少开几个应用，选 **少切换**。想让每一步都用已核实的会员工具，选 **只用已有会员**。只看谁更适合这件事，选 **按匹配度**。
+
+**换偏好不再消耗 Codex 额度。** Mac 会用刚才的方案重新筛选，会员和额度留在本机。没有合适的方案时，工作台会告诉你卡在哪一步。点 **修改需求** 可以改原文，再点 **请 Codex 推荐** 才会重新发送。
 
 如果有一款没装的 AI 特别合适，最多额外提示一款，标明 **可选 · 未安装**。安装状态以上次盘点为准。点「看官网」只打开网站，不会替你安装。
 
@@ -102,6 +104,12 @@ https://github.com/CC-NativeLab/ai-starter-pack
 
 </details>
 
+## 从发出 ZIP 到选好 AI，工作台是怎么做的？
+
+![AI 工作台技术流程图。从发给 Codex、检测本机 AI、对比热门十款、按需安装，到生成工作台、查看额度和推荐方案。没有合适的方案时，可以换偏好或修改需求。](/../readme-media/architecture.png)
+
+图里的用户只核实了 Claude 会员，选「只用已有会员」时，缺了能看录像找报价的工具。换成 **综合推荐** 后，就能先用 Gemini 找到报价，自己核对后再交给 Claude 做幻灯片。
+
 ---
 
 **[↓ 下载 ai-starter-pack.zip](https://github.com/CC-NativeLab/ai-starter-pack/blob/main/ai-starter-pack.zip?raw=true)**　只想整理已有的 AI，也可以直接用。
@@ -120,7 +128,7 @@ https://github.com/CC-NativeLab/ai-starter-pack
 <summary><strong>会扣费吗？别人能看到我的会员吗？</strong></summary>
 
 - **日常使用**　打开工作台、看记录、刷新额度，都不会消耗 Codex 对话额度。让 Codex 搭工作台、查榜单、核对会员或推荐 AI 会使用你自己的额度。打开其他 AI 后，按各自的规则使用。
-- **智能推荐**　用兼容的官方 Codex 桌面版登录自己的 ChatGPT 账号，不用填密钥。点「请 Codex 推荐」才会把本次需求、候选 AI 的名称、能力介绍和可选标记发给 Codex。不会附上会员记录、文件路径或文件内容。没登录或版本不兼容时会提示原因，不会切换账号或改用付费 API。
+- **智能推荐**　用兼容的官方 Codex 桌面版登录自己的 ChatGPT 账号，不用填密钥。点「请 Codex 推荐」才会把本次需求、你选的必需能力、候选 AI 的名称、能力介绍和可选标记发给 Codex。不会附上会员记录、文件路径或文件内容。没登录或版本不兼容时会提示原因，不会切换账号或改用付费 API。
 - **语音输入**　用的是 [Mac 自带的听写](https://support.apple.com/zh-sg/guide/mac-help/-mh40584/mac)。首次使用可能需要在系统设置的「键盘」里开启听写。是否需要联网由系统和语言决定。说完只会填入文字，不会自动发送。
 - **购买和登录**　你可以说「跳过会员」。工作台不会替你买会员、绑卡、开试用或领取积分。
 - **分享**　把下载的 ZIP 发给朋友就行。里面没有你的账号、会员记录或应用清单。朋友装好后看到的是自己的内容。
